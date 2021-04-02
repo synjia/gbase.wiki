@@ -9,7 +9,7 @@ where a.rown<=10 and a.res_class is not null order by a.res_class;
 
 前后函数
 ---
-* lag() 滞后 & lead() 领先
+* lag() 前x行 & lead() 后x行
 ```
 CREATE PROCEDURE "insert_into_kp30_left_hour_2019"(everyday  datetime)
 begin
